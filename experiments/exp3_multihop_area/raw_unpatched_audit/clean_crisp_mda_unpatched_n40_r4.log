@@ -1,0 +1,87 @@
+
+[DBG] Detection Pipeline Counters (all nodes, aggregated)
+  CheckStage1 calls:        5170
+  Check1 HopInvA (hard):    0
+  Check1 HopInvB (anomaly): 0
+  Check1 SeqDecrement:      10
+  Check1 SeqJump (drop):    0
+  Check1 TokenFail (drop):  0
+  Check1 Pass:              5160
+  RecordObservation calls:  5279
+  RecordObs HardViol:       119
+  RecordObs Anomaly:        0
+
+[DBG] SeqDecrement Baseline Analysis (threshold=500)
+  SeqDec against HIGH baseline (>=threshold, likely forged): 0
+  SeqDec against LOW  baseline (<threshold, likely legit):   10
+  SeqDec caused by other nodes' post-promotion baseline drift: 10
+
+[DBG] Section 12 (Revised) Quorum Baseline Authority Diagnostics
+  Quorum promotions (inline, W>=1.6):             2
+  Decayed quorum promotions (timer, W>=floor):    4
+  Suspicious jumps/bootstrap held pending:        53
+  Jumps within soft threshold (immediate update):  7
+  Pending groups still unresolved:               47
+
+[DBG] Section 14 Downward Baseline Re-Correction Diagnostics
+  Downward baseline corrections applied (W>=1.6): 0
+
+[DBG] First-Seq-Setter Cross-Reference (total unique dsts with first RREP accepted: 0)
+  First setter was a colluder:      0
+  First setter was honest:          0
+  Colluder first + high seq:        0 (poisoned baseline)
+  Honest first + high seq:          0
+
+[DBG] Distribution of hard violation hits among 0 blacklisted honest nodes:
+
+[DBG] Per-observer Malicious trigger detail for 0 falsely-blacklisted honest nodes:
+
+[CRISP] Results
+  crispEnabled:              true
+  mobilityFilterAodvEnabled:true
+  attackEnabled:            false
+  stealthAttack:            false
+  colluderCount:            0
+  txPackets:                6411
+  rxPackets:                4329
+  pdrPercent:               67.52
+  avgDelayMs:               73.68
+  throughputKbps:           118.21
+  attackDroppedPackets:     0
+  attackForgedReplies:      0
+  crispAuthFailures:        109
+  crispConfirmations:        1
+  blacklistedColluderCount: 0
+  blacklistedHonestCount:   0
+  truePositive:              0
+  falsePositive:             0
+  trueNegative:              40
+  falseNegative:             0
+  detectionPrecision%:      N/A
+  detectionRecall%:         N/A
+  detectionAccuracy%:       100.00
+  falsePositiveRate%:       0.00
+  specificity%:             100.00
+  suspicionLatencyS:        -1 (unavailable)
+  isolationLatencyS:        119.00
+  routeFlaps:               1983
+  mdaDataRouteDecisions:    27644
+  mdaDataViaConfirmedMalicious: 4
+  mdaDataViaConfirmedMalicious%: 0.01
+  mdaRelaySelections:       2198
+  mdaMaliciousRelaySelections: 0
+  mdaMaliciousRelaySelection%: 0.00
+  mdaKinematicRejects:      0
+  mdaRreqSuppressedBySpeed: 3181
+  meanHopDelivered:         2.5027
+  meanHopFlowMon:           1.5582
+  deliveredDataCount:       4329
+  intermZeroTagCount:       124
+  ctrlTxCount:              24840
+  ctrlTxBytes:              706280
+
+[MDA-DIAG] Per-colluder opportunity audit
+  ip,forgedRreps,blacklisted,hardViolations,mdaRelaySelections,rreqSpeedSuppressions
+
+--- STDERR ---
+[CRISP] start  crisp=true  mda=true  attack=false  colluders=0  stealthAttack=false

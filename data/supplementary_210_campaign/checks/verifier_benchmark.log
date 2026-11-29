@@ -1,0 +1,5 @@
+operation,claimedSequence,repetitions,accepted,minUs,medianUs,maxUs
+continuity_gap_1,11,1000,1,0.22,0.229,1.158
+anchor_100,100,100,1,21.074,21.401,25.712
+anchor_9999,9999,30,1,2050.03,2118.96,2152.67
+invalid_claim_100000,100000,10,0,0.013,0.015,0.031

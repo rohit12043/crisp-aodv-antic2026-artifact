@@ -1,0 +1,130 @@
+{
+  "key": "n40_a20_modified_aodv_r06",
+  "nodes": 40,
+  "attack": 20,
+  "mode": "modified_aodv",
+  "run": 6,
+  "command": [
+    "data/supplementary_210_campaign/build/bin/reviewer",
+    "--researchMode=modified_aodv",
+    "--researchOutput=data/supplementary_210_campaign/cases/n40_a20_modified_aodv_r06/trace",
+    "--numNodes=40",
+    "--numGroups=4",
+    "--colludersPerGroup=2",
+    "--dropRate=1",
+    "--rngRun=6",
+    "--simTime=150.0",
+    "--enableMobilityFilterAodv=false",
+    "--reciprocalRs=false",
+    "--researchBudget=100",
+    "--watchdogTimeout=1"
+  ],
+  "status": "ok",
+  "metrics": {
+    "pdrPercent": 71.16,
+    "txPackets": 6411.0,
+    "rxPackets": 4562.0,
+    "avgDelayMs": 194.19,
+    "routeFlaps": 7578.0,
+    "attackDroppedPackets": 370.0,
+    "attackForgedReplies": 11166.0,
+    "crispAuthFailures": 0.0,
+    "application_packets_not_received": 1849.0
+  },
+  "measurements": {
+    "control_tx": 69067,
+    "aodv_payload_bytes": 1761682,
+    "honest_observer_union_tp": 0,
+    "honest_observer_union_fp": 0,
+    "honest_observer_union_recall": 0,
+    "honest_observer_union_precision": null,
+    "trust_report_tx": 0,
+    "trust_report_payload_bytes": 0,
+    "watchdog_forwarded": 0,
+    "watchdog_timeouts": 0,
+    "stage1_calls": 0,
+    "observations": 0,
+    "replay_tx": 0,
+    "replay_accepts": 0,
+    "replay_rejects": 0,
+    "replay_first_hop_accepts": 0,
+    "replay_first_hop_rejects": 0,
+    "replay_cache_waits": 0,
+    "tbmr_excluded_control_rx": 0,
+    "tbmr_trusted_rreq_tx": 0,
+    "attackers": [
+      {
+        "node": 10,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.22,
+        "pre_confirmation_attack_drops": 13,
+        "total_attack_drops": 13,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 11,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2211,
+        "pre_confirmation_attack_drops": 22,
+        "total_attack_drops": 22,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 15,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2211,
+        "pre_confirmation_attack_drops": 32,
+        "total_attack_drops": 32,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 16,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2211,
+        "pre_confirmation_attack_drops": 10,
+        "total_attack_drops": 10,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 20,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2137,
+        "pre_confirmation_attack_drops": 155,
+        "total_attack_drops": 155,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 21,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2137,
+        "pre_confirmation_attack_drops": 31,
+        "total_attack_drops": 31,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 25,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2137,
+        "pre_confirmation_attack_drops": 48,
+        "total_attack_drops": 48,
+        "final_honest_observers": 0
+      },
+      {
+        "node": 26,
+        "first_confirmation_s": -1,
+        "first_attack_s": 10.2137,
+        "pre_confirmation_attack_drops": 59,
+        "total_attack_drops": 59,
+        "final_honest_observers": 0
+      }
+    ]
+  },
+  "wall_seconds": 82.05065398300212,
+  "files": {
+    "stdout.log": "559a4101f7e26bff7994ee821fe83d8f9d1cc20969e49fefbeb804f3c453ddbf",
+    "stderr.log": "e6c45d7f2a34da53f529abfc062203cc42d9954ba35528e0a49b915d0eb12594",
+    "trace_events.csv": "d11b5b8945824b1b81758aef581dd2f39ab7f0894090b56f4ff38d726aa22f38",
+    "trace_coverage.csv": "6d70983e0e69c4d6d677aa36464595478206706d8ca3559bbb06a6b6aa3ad8ab",
+    "trace_measurements.json": "e2c044f01ed74fab10b96dd0b1d275092b5107dceee75b03b5a61fc59430de8e"
+  }
+}

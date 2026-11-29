@@ -1,0 +1,12 @@
+created=2026-08-06T18:42:20.643917+00:00
+seeds=1,2,3,4,5,6,7,8,9,10
+modes=ofa_off
+attack=true
+numNodes=40
+numGroups=4
+colludersPerGroup=2
+extra_args=--dropRate=1 --simTime=150 --areaMax=300
+mobility_trace_dir=
+mobility_trace_interval=15
+
+ofa_off: CRISP behavioral stages only; OFA disabled.

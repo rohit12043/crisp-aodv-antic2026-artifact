@@ -1,0 +1,106 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+CRISP: Colluder node=10 IP=10.1.0.11
+CRISP: Colluder node=11 IP=10.1.0.12
+CRISP: Colluder node=15 IP=10.1.0.16
+CRISP: Colluder node=16 IP=10.1.0.17
+CRISP: Colluder node=20 IP=10.1.0.21
+CRISP: Colluder node=21 IP=10.1.0.22
+CRISP: Colluder node=25 IP=10.1.0.26
+CRISP: Colluder node=26 IP=10.1.0.27
+[CRISP] start  crisp=true  mda=false  attack=true  colluders=8  stealthAttack=false
+
+[DBG] Detection Pipeline Counters (all nodes, aggregated)
+  CheckStage1 calls:        10399
+  Check1 HopInvA (hard):    0
+  Check1 HopInvB (anomaly): 0
+  Check1 SeqDecrement:      614
+  Check1 SeqJump (drop):    0
+  Check1 TokenFail (drop):  0
+  Check1 Pass:              9785
+  RecordObservation calls:  10399
+  RecordObs HardViol:       614
+  RecordObs Anomaly:        0
+
+[DBG] SeqDecrement Baseline Analysis (threshold=500)
+  SeqDec against HIGH baseline (>=threshold, likely forged): 609
+  SeqDec against LOW  baseline (<threshold, likely legit):   5
+  SeqDec caused by other nodes' post-promotion baseline drift: 416
+
+[DBG] Section 12 (Revised) Quorum Baseline Authority Diagnostics
+  Quorum promotions (inline, W>=1.6):             68
+  Decayed quorum promotions (timer, W>=floor):    61
+  Suspicious jumps/bootstrap held pending:        278
+  Jumps within soft threshold (immediate update):  240
+  Pending groups still unresolved:               136
+
+[DBG] Section 14 Downward Baseline Re-Correction Diagnostics
+  Downward baseline corrections applied (W>=1.6): 13
+
+[DBG] First-Seq-Setter Cross-Reference (total unique dsts with first RREP accepted: 0)
+  First setter was a colluder:      0
+  First setter was honest:          0
+  Colluder first + high seq:        0 (poisoned baseline)
+  Honest first + high seq:          0
+
+[DBG] Distribution of hard violation hits among 2 blacklisted honest nodes:
+  Nodes with exactly 15 hard violation hit(s): 1
+  Nodes with exactly 16 hard violation hit(s): 1
+
+[DBG] Per-observer Malicious trigger detail for 2 falsely-blacklisted honest nodes:
+  Honest node 10.1.0.31: triggered Malicious at 1 observer(s)
+    observer=26 sumT=15 sumA=10 phiX=0.667
+    observer=26 sumT=10 sumA=12 phiX=1.000
+  Honest node 10.1.0.39: triggered Malicious at 1 observer(s)
+    observer=20 sumT=10 sumA=7 phiX=0.700
+
+[CRISP] Results
+  crispEnabled:              true
+  mobilityFilterAodvEnabled:false
+  attackEnabled:            true
+  stealthAttack:            false
+  colluderCount:            8
+  txPackets:                6411
+  rxPackets:                5063
+  pdrPercent:               78.97
+  avgDelayMs:               191.67
+  throughputKbps:           138.25
+  attackDroppedPackets:     264
+  attackForgedReplies:      10035
+  crispAuthFailures:        0
+  crispConfirmations:        20
+  blacklistedColluderCount: 4
+  blacklistedHonestCount:   2
+  truePositive:              4
+  falsePositive:             2
+  trueNegative:              30
+  falseNegative:             4
+  detectionPrecision%:      66.666667
+  detectionRecall%:         50.000000
+  detectionAccuracy%:       85.00
+  falsePositiveRate%:       6.25
+  specificity%:             93.75
+  suspicionLatencyS:        -1 (unavailable)
+  isolationLatencyS:        53.00
+  routeFlaps:               5332
+  mdaDataRouteDecisions:    25753
+  mdaDataViaConfirmedMalicious: 390
+  mdaDataViaConfirmedMalicious%: 1.51
+  mdaRelaySelections:       0
+  mdaMaliciousRelaySelections: 0
+  mdaMaliciousRelaySelection%: 0.00
+  mdaKinematicRejects:      0
+  mdaRreqSuppressedBySpeed: 0
+
+[MDA-DIAG] Per-colluder opportunity audit
+  ip,forgedRreps,blacklisted,hardViolations,mdaRelaySelections,rreqSpeedSuppressions
+  10.1.0.11,1266,1,47,0,0
+  10.1.0.12,1262,1,58,0,0
+  10.1.0.16,1239,0,14,0,0
+  10.1.0.17,1277,1,38,0,0
+  10.1.0.21,1250,0,19,0,0
+  10.1.0.22,1205,0,2,0,0
+  10.1.0.26,1274,0,25,0,0
+  10.1.0.27,1262,1,27,0,0

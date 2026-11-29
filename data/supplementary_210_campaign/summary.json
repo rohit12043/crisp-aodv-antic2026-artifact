@@ -1,0 +1,3032 @@
+{
+  "complete": true,
+  "passed": 210,
+  "planned": 210,
+  "failed": [],
+  "interrupted": [],
+  "build_manifest_sha256": "fdaac8d5a5a3c311b55ecec7642e7d67aca064e683a74c4ac35e1ac378e3731c",
+  "groups": [
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "full",
+      "count": 10,
+      "mean": 76.96900000000001,
+      "ci95_halfwidth": 5.059822382587838,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 76.96900000000001,
+          "ci95_halfwidth": 5.059822382587838
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 4934.5,
+          "ci95_halfwidth": 324.31884357051194
+        },
+        "avgDelayMs": {
+          "mean": 217.55599999999998,
+          "ci95_halfwidth": 4.663372598406321
+        },
+        "routeFlaps": {
+          "mean": 1603.9,
+          "ci95_halfwidth": 94.66733574832408
+        },
+        "attackDroppedPackets": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "attackForgedReplies": {
+          "mean": 12601.5,
+          "ci95_halfwidth": 362.6484413576844
+        },
+        "crispAuthFailures": {
+          "mean": 7131.7,
+          "ci95_halfwidth": 419.34480401375725
+        },
+        "application_packets_not_received": {
+          "mean": 1476.5,
+          "ci95_halfwidth": 324.31884357051194
+        },
+        "control_tx": {
+          "mean": 74433.8,
+          "ci95_halfwidth": 1763.3225697709586
+        },
+        "aodv_payload_bytes": {
+          "mean": 1941348.2,
+          "ci95_halfwidth": 44564.60646376701
+        },
+        "honest_observer_union_tp": {
+          "mean": 8.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_precision": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 4705.2,
+          "ci95_halfwidth": 237.87904123751161
+        },
+        "observations": {
+          "mean": 11836.9,
+          "ci95_halfwidth": 505.2312440329037
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "modified_aodv",
+      "count": 10,
+      "mean": 64.817,
+      "ci95_halfwidth": 5.177664411369331,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 64.817,
+          "ci95_halfwidth": 5.177664411369331
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 4155.4,
+          "ci95_halfwidth": 331.9232403951833
+        },
+        "avgDelayMs": {
+          "mean": 195.211,
+          "ci95_halfwidth": 3.553357686794273
+        },
+        "routeFlaps": {
+          "mean": 7361.2,
+          "ci95_halfwidth": 355.89112716377656
+        },
+        "attackDroppedPackets": {
+          "mean": 339.5,
+          "ci95_halfwidth": 70.71246628622882
+        },
+        "attackForgedReplies": {
+          "mean": 11283.3,
+          "ci95_halfwidth": 238.08003773809682
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 2255.6,
+          "ci95_halfwidth": 331.92324039518326
+        },
+        "control_tx": {
+          "mean": 71034.6,
+          "ci95_halfwidth": 1481.8004398256455
+        },
+        "aodv_payload_bytes": {
+          "mean": 1806957.2,
+          "ci95_halfwidth": 37528.87933438351
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "ofa_off",
+      "count": 10,
+      "mean": 68.041,
+      "ci95_halfwidth": 4.497242592573626,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 68.041,
+          "ci95_halfwidth": 4.497242592573626
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 4362.1,
+          "ci95_halfwidth": 288.40260309356785
+        },
+        "avgDelayMs": {
+          "mean": 195.58300000000003,
+          "ci95_halfwidth": 7.064200094755041
+        },
+        "routeFlaps": {
+          "mean": 6706.8,
+          "ci95_halfwidth": 230.18412210994634
+        },
+        "attackDroppedPackets": {
+          "mean": 382.7,
+          "ci95_halfwidth": 74.67940087984098
+        },
+        "attackForgedReplies": {
+          "mean": 11352.1,
+          "ci95_halfwidth": 433.16558275002154
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 2048.9,
+          "ci95_halfwidth": 288.40260309356785
+        },
+        "control_tx": {
+          "mean": 70714.4,
+          "ci95_halfwidth": 2369.02543716589
+        },
+        "aodv_payload_bytes": {
+          "mean": 1867729.4,
+          "ci95_halfwidth": 60486.692819737356
+        },
+        "honest_observer_union_tp": {
+          "mean": 1.5,
+          "ci95_halfwidth": 1.0796387157984537
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.1,
+          "ci95_halfwidth": 0.22621571627982048
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.1875,
+          "ci95_halfwidth": 0.13495483947480671
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 12804.0,
+          "ci95_halfwidth": 383.5693358918125
+        },
+        "observations": {
+          "mean": 12798.2,
+          "ci95_halfwidth": 382.5736342670956
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "ofa_only",
+      "count": 10,
+      "mean": 76.253,
+      "ci95_halfwidth": 6.2027609188833015,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 76.253,
+          "ci95_halfwidth": 6.2027609188833015
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 4888.5,
+          "ci95_halfwidth": 397.6536929201318
+        },
+        "avgDelayMs": {
+          "mean": 213.95,
+          "ci95_halfwidth": 7.65411460959294
+        },
+        "routeFlaps": {
+          "mean": 1469.5,
+          "ci95_halfwidth": 131.8877289591451
+        },
+        "attackDroppedPackets": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "attackForgedReplies": {
+          "mean": 12231.4,
+          "ci95_halfwidth": 642.0684305555575
+        },
+        "crispAuthFailures": {
+          "mean": 6626.4,
+          "ci95_halfwidth": 399.23598295527313
+        },
+        "application_packets_not_received": {
+          "mean": 1522.5,
+          "ci95_halfwidth": 397.6536929201318
+        },
+        "control_tx": {
+          "mean": 72876.9,
+          "ci95_halfwidth": 3672.6054841372747
+        },
+        "aodv_payload_bytes": {
+          "mean": 1908453.0,
+          "ci95_halfwidth": 87322.71256630642
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "replay_only",
+      "count": 10,
+      "mean": 69.05300000000003,
+      "ci95_halfwidth": 6.272254763501932,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 69.05300000000003,
+          "ci95_halfwidth": 6.272254763501932
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 4427.0,
+          "ci95_halfwidth": 402.12575280834307
+        },
+        "avgDelayMs": {
+          "mean": 188.698,
+          "ci95_halfwidth": 5.661036234549248
+        },
+        "routeFlaps": {
+          "mean": 5985.7,
+          "ci95_halfwidth": 223.70716326595848
+        },
+        "attackDroppedPackets": {
+          "mean": 277.1,
+          "ci95_halfwidth": 47.64328312051732
+        },
+        "attackForgedReplies": {
+          "mean": 11703.2,
+          "ci95_halfwidth": 299.26244600552695
+        },
+        "crispAuthFailures": {
+          "mean": 2.2,
+          "ci95_halfwidth": 2.1274435893402885
+        },
+        "application_packets_not_received": {
+          "mean": 1984.0,
+          "ci95_halfwidth": 402.12575280834307
+        },
+        "control_tx": {
+          "mean": 73289.6,
+          "ci95_halfwidth": 1754.1983805017971
+        },
+        "aodv_payload_bytes": {
+          "mean": 1924901.6,
+          "ci95_halfwidth": 43702.04424029696
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.2,
+          "ci95_halfwidth": 0.45243143255964097
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.025,
+          "ci95_halfwidth": 0.05655392906995512
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 13283.5,
+          "ci95_halfwidth": 490.7684664605522
+        },
+        "observations": {
+          "mean": 13282.2,
+          "ci95_halfwidth": 489.5761765137502
+        },
+        "replay_tx": {
+          "mean": 11703.2,
+          "ci95_halfwidth": 299.26244600552695
+        },
+        "replay_accepts": {
+          "mean": 6205.5,
+          "ci95_halfwidth": 189.9542378038314
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 3605.6,
+          "ci95_halfwidth": 144.93200747817752
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "tbmr",
+      "count": 10,
+      "mean": 4.849,
+      "ci95_halfwidth": 2.2329385797206354,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 4.849,
+          "ci95_halfwidth": 2.2329385797206354
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 310.8,
+          "ci95_halfwidth": 143.14599730736012
+        },
+        "avgDelayMs": {
+          "mean": 513.2030000000001,
+          "ci95_halfwidth": 8.66638222068731
+        },
+        "routeFlaps": {
+          "mean": 7476.9,
+          "ci95_halfwidth": 449.8562348142581
+        },
+        "attackDroppedPackets": {
+          "mean": 166.3,
+          "ci95_halfwidth": 31.081322308778898
+        },
+        "attackForgedReplies": {
+          "mean": 29445.7,
+          "ci95_halfwidth": 2485.6732564239796
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 6100.2,
+          "ci95_halfwidth": 143.14599730736012
+        },
+        "control_tx": {
+          "mean": 240333.5,
+          "ci95_halfwidth": 10580.579820189205
+        },
+        "aodv_payload_bytes": {
+          "mean": 5885599.0,
+          "ci95_halfwidth": 256285.00576291076
+        },
+        "honest_observer_union_tp": {
+          "mean": 8.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 4.1,
+          "ci95_halfwidth": 1.5618170712084998
+        },
+        "honest_observer_union_recall": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_precision": {
+          "mean": 0.6829473,
+          "ci95_halfwidth": 0.09889851580467175
+        },
+        "trust_report_tx": {
+          "mean": 182.7,
+          "ci95_halfwidth": 32.6950193768015
+        },
+        "trust_report_payload_bytes": {
+          "mean": 2375.1,
+          "ci95_halfwidth": 425.0352518984196
+        },
+        "watchdog_forwarded": {
+          "mean": 25.4,
+          "ci95_halfwidth": 14.994839381698924
+        },
+        "watchdog_timeouts": {
+          "mean": 871.2,
+          "ci95_halfwidth": 101.1542658348329
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 7251.8,
+          "ci95_halfwidth": 2485.593072925327
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 274531.3,
+          "ci95_halfwidth": 13988.648682755804
+        }
+      }
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "mode": "tbmr_literal",
+      "count": 10,
+      "mean": 4.78,
+      "ci95_halfwidth": 2.207908655768071,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 4.78,
+          "ci95_halfwidth": 2.207908655768071
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 306.4,
+          "ci95_halfwidth": 141.5234802147096
+        },
+        "avgDelayMs": {
+          "mean": 512.9060000000002,
+          "ci95_halfwidth": 9.21903918664143
+        },
+        "routeFlaps": {
+          "mean": 7455.3,
+          "ci95_halfwidth": 495.38189408495884
+        },
+        "attackDroppedPackets": {
+          "mean": 184.1,
+          "ci95_halfwidth": 43.77850490235735
+        },
+        "attackForgedReplies": {
+          "mean": 29520.8,
+          "ci95_halfwidth": 2514.9144966767717
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 6104.6,
+          "ci95_halfwidth": 141.5234802147096
+        },
+        "control_tx": {
+          "mean": 239322.7,
+          "ci95_halfwidth": 11564.937310504765
+        },
+        "aodv_payload_bytes": {
+          "mean": 5863092.4,
+          "ci95_halfwidth": 278126.6503781262
+        },
+        "honest_observer_union_tp": {
+          "mean": 8.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 4.1,
+          "ci95_halfwidth": 1.5978083629043778
+        },
+        "honest_observer_union_recall": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_precision": {
+          "mean": 0.6838797,
+          "ci95_halfwidth": 0.1006058713033268
+        },
+        "trust_report_tx": {
+          "mean": 195.2,
+          "ci95_halfwidth": 36.46496305753135
+        },
+        "trust_report_payload_bytes": {
+          "mean": 2537.6,
+          "ci95_halfwidth": 474.04451974790754
+        },
+        "watchdog_forwarded": {
+          "mean": 25.3,
+          "ci95_halfwidth": 16.884881420275168
+        },
+        "watchdog_timeouts": {
+          "mean": 908.5,
+          "ci95_halfwidth": 114.19960972859784
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 7565.2,
+          "ci95_halfwidth": 2552.8221641912546
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 272201.1,
+          "ci95_halfwidth": 15407.308867739053
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "full",
+      "count": 10,
+      "mean": 46.527,
+      "ci95_halfwidth": 5.901899250651946,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 46.527,
+          "ci95_halfwidth": 5.901899250651946
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 2982.8,
+          "ci95_halfwidth": 378.3593841006667
+        },
+        "avgDelayMs": {
+          "mean": 340.06100000000004,
+          "ci95_halfwidth": 11.044161025203595
+        },
+        "routeFlaps": {
+          "mean": 1916.8,
+          "ci95_halfwidth": 114.59105663674228
+        },
+        "attackDroppedPackets": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "attackForgedReplies": {
+          "mean": 28680.4,
+          "ci95_halfwidth": 1221.864878755616
+        },
+        "crispAuthFailures": {
+          "mean": 9214.3,
+          "ci95_halfwidth": 503.44131892916147
+        },
+        "application_packets_not_received": {
+          "mean": 3428.2,
+          "ci95_halfwidth": 378.3593841006667
+        },
+        "control_tx": {
+          "mean": 157387.4,
+          "ci95_halfwidth": 6417.2137154607235
+        },
+        "aodv_payload_bytes": {
+          "mean": 4067999.2,
+          "ci95_halfwidth": 162545.10839378863
+        },
+        "honest_observer_union_tp": {
+          "mean": 12.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_precision": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 5966.4,
+          "ci95_halfwidth": 345.0585580581618
+        },
+        "observations": {
+          "mean": 15180.7,
+          "ci95_halfwidth": 694.2499398834017
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "modified_aodv",
+      "count": 10,
+      "mean": 36.92,
+      "ci95_halfwidth": 7.409734835989669,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 36.92,
+          "ci95_halfwidth": 7.409734835989669
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 2366.9,
+          "ci95_halfwidth": 475.06610417110033
+        },
+        "avgDelayMs": {
+          "mean": 301.729,
+          "ci95_halfwidth": 12.523245866959742
+        },
+        "routeFlaps": {
+          "mean": 8676.6,
+          "ci95_halfwidth": 251.33646343545763
+        },
+        "attackDroppedPackets": {
+          "mean": 174.5,
+          "ci95_halfwidth": 44.627225861729876
+        },
+        "attackForgedReplies": {
+          "mean": 25848.1,
+          "ci95_halfwidth": 960.3793355150264
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 4044.1,
+          "ci95_halfwidth": 475.06610417110033
+        },
+        "control_tx": {
+          "mean": 148012.0,
+          "ci95_halfwidth": 4766.623404821018
+        },
+        "aodv_payload_bytes": {
+          "mean": 3783935.4,
+          "ci95_halfwidth": 120805.95718013945
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "ofa_off",
+      "count": 10,
+      "mean": 40.362,
+      "ci95_halfwidth": 3.7277940169773376,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 40.362,
+          "ci95_halfwidth": 3.7277940169773376
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 2587.6,
+          "ci95_halfwidth": 238.92544653829697
+        },
+        "avgDelayMs": {
+          "mean": 305.573,
+          "ci95_halfwidth": 8.616279872224682
+        },
+        "routeFlaps": {
+          "mean": 9049.6,
+          "ci95_halfwidth": 395.692063710139
+        },
+        "attackDroppedPackets": {
+          "mean": 195.2,
+          "ci95_halfwidth": 38.69809783109321
+        },
+        "attackForgedReplies": {
+          "mean": 27906.0,
+          "ci95_halfwidth": 999.3843496062451
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 3823.4,
+          "ci95_halfwidth": 238.92544653829697
+        },
+        "control_tx": {
+          "mean": 158656.8,
+          "ci95_halfwidth": 5454.826852844795
+        },
+        "aodv_payload_bytes": {
+          "mean": 4129430.0,
+          "ci95_halfwidth": 138495.37258567844
+        },
+        "honest_observer_union_tp": {
+          "mean": 1.3,
+          "ci95_halfwidth": 1.2182089141308132
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.10833325999999999,
+          "ci95_halfwidth": 0.10151732643000043
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 16567.8,
+          "ci95_halfwidth": 855.8606078695129
+        },
+        "observations": {
+          "mean": 16561.1,
+          "ci95_halfwidth": 858.3074263933958
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "ofa_only",
+      "count": 10,
+      "mean": 46.361000000000004,
+      "ci95_halfwidth": 6.240717642305328,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 46.361000000000004,
+          "ci95_halfwidth": 6.240717642305328
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 2972.3,
+          "ci95_halfwidth": 400.05688553274155
+        },
+        "avgDelayMs": {
+          "mean": 346.106,
+          "ci95_halfwidth": 17.390150053448334
+        },
+        "routeFlaps": {
+          "mean": 1785.2,
+          "ci95_halfwidth": 119.41237987144606
+        },
+        "attackDroppedPackets": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "attackForgedReplies": {
+          "mean": 29007.3,
+          "ci95_halfwidth": 1391.662263680288
+        },
+        "crispAuthFailures": {
+          "mean": 9176.6,
+          "ci95_halfwidth": 579.4285154852936
+        },
+        "application_packets_not_received": {
+          "mean": 3438.7,
+          "ci95_halfwidth": 400.05688553274155
+        },
+        "control_tx": {
+          "mean": 159229.4,
+          "ci95_halfwidth": 7453.467663430328
+        },
+        "aodv_payload_bytes": {
+          "mean": 4121155.2,
+          "ci95_halfwidth": 187257.75490407326
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "replay_only",
+      "count": 10,
+      "mean": 41.88,
+      "ci95_halfwidth": 6.712444583636514,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 41.88,
+          "ci95_halfwidth": 6.712444583636514
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 2684.9,
+          "ci95_halfwidth": 430.35989447245373
+        },
+        "avgDelayMs": {
+          "mean": 299.44399999999996,
+          "ci95_halfwidth": 7.0976938513948795
+        },
+        "routeFlaps": {
+          "mean": 7896.0,
+          "ci95_halfwidth": 437.83855629311574
+        },
+        "attackDroppedPackets": {
+          "mean": 180.6,
+          "ci95_halfwidth": 31.05597508215142
+        },
+        "attackForgedReplies": {
+          "mean": 28641.1,
+          "ci95_halfwidth": 1230.2727142649578
+        },
+        "crispAuthFailures": {
+          "mean": 7.5,
+          "ci95_halfwidth": 5.685474996378206
+        },
+        "application_packets_not_received": {
+          "mean": 3726.1,
+          "ci95_halfwidth": 430.35989447245373
+        },
+        "control_tx": {
+          "mean": 162865.5,
+          "ci95_halfwidth": 7074.838926699758
+        },
+        "aodv_payload_bytes": {
+          "mean": 4235661.6,
+          "ci95_halfwidth": 180198.3519175901
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 16723.7,
+          "ci95_halfwidth": 859.6145658492923
+        },
+        "observations": {
+          "mean": 16727.6,
+          "ci95_halfwidth": 863.6213843117336
+        },
+        "replay_tx": {
+          "mean": 28641.1,
+          "ci95_halfwidth": 1230.2727142649578
+        },
+        "replay_accepts": {
+          "mean": 8217.4,
+          "ci95_halfwidth": 539.7639722250758
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 5263.0,
+          "ci95_halfwidth": 305.8942490222894
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "tbmr",
+      "count": 10,
+      "mean": 1.1480000000000001,
+      "ci95_halfwidth": 0.86772265201286,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 1.1480000000000001,
+          "ci95_halfwidth": 0.86772265201286
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 73.5,
+          "ci95_halfwidth": 55.63276688616028
+        },
+        "avgDelayMs": {
+          "mean": 504.09399999999994,
+          "ci95_halfwidth": 5.219332751168243
+        },
+        "routeFlaps": {
+          "mean": 10349.1,
+          "ci95_halfwidth": 243.74128457554684
+        },
+        "attackDroppedPackets": {
+          "mean": 103.4,
+          "ci95_halfwidth": 32.35965546440413
+        },
+        "attackForgedReplies": {
+          "mean": 34747.8,
+          "ci95_halfwidth": 592.3344097156435
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 6337.5,
+          "ci95_halfwidth": 55.63276688616028
+        },
+        "control_tx": {
+          "mean": 453626.8,
+          "ci95_halfwidth": 17019.663130579178
+        },
+        "aodv_payload_bytes": {
+          "mean": 11033301.0,
+          "ci95_halfwidth": 410240.1481695966
+        },
+        "honest_observer_union_tp": {
+          "mean": 11.7,
+          "ci95_halfwidth": 0.4828291119331838
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.8,
+          "ci95_halfwidth": 0.5642811372151657
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.975,
+          "ci95_halfwidth": 0.04023579858230252
+        },
+        "honest_observer_union_precision": {
+          "mean": 0.9376373999999998,
+          "ci95_halfwidth": 0.04396255095815481
+        },
+        "trust_report_tx": {
+          "mean": 131.0,
+          "ci95_halfwidth": 29.411909797494733
+        },
+        "trust_report_payload_bytes": {
+          "mean": 1703.0,
+          "ci95_halfwidth": 382.35482736743154
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 630.0,
+          "ci95_halfwidth": 99.22595968888034
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 2500.3,
+          "ci95_halfwidth": 380.09686626740967
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 614112.1,
+          "ci95_halfwidth": 17214.50481604541
+        }
+      }
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "mode": "tbmr_literal",
+      "count": 10,
+      "mean": 1.1480000000000001,
+      "ci95_halfwidth": 0.86772265201286,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 1.1480000000000001,
+          "ci95_halfwidth": 0.86772265201286
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 73.5,
+          "ci95_halfwidth": 55.63276688616028
+        },
+        "avgDelayMs": {
+          "mean": 504.09399999999994,
+          "ci95_halfwidth": 5.219332751168243
+        },
+        "routeFlaps": {
+          "mean": 10349.1,
+          "ci95_halfwidth": 243.74128457554684
+        },
+        "attackDroppedPackets": {
+          "mean": 103.4,
+          "ci95_halfwidth": 32.35965546440413
+        },
+        "attackForgedReplies": {
+          "mean": 34747.8,
+          "ci95_halfwidth": 592.3344097156435
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 6337.5,
+          "ci95_halfwidth": 55.63276688616028
+        },
+        "control_tx": {
+          "mean": 453626.8,
+          "ci95_halfwidth": 17019.663130579178
+        },
+        "aodv_payload_bytes": {
+          "mean": 11033301.0,
+          "ci95_halfwidth": 410240.1481695966
+        },
+        "honest_observer_union_tp": {
+          "mean": 11.7,
+          "ci95_halfwidth": 0.4828291119331838
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.8,
+          "ci95_halfwidth": 0.5642811372151657
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.975,
+          "ci95_halfwidth": 0.04023579858230252
+        },
+        "honest_observer_union_precision": {
+          "mean": 0.9376373999999998,
+          "ci95_halfwidth": 0.04396255095815481
+        },
+        "trust_report_tx": {
+          "mean": 131.0,
+          "ci95_halfwidth": 29.411909797494733
+        },
+        "trust_report_payload_bytes": {
+          "mean": 1703.0,
+          "ci95_halfwidth": 382.35482736743154
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 630.0,
+          "ci95_halfwidth": 99.22595968888034
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 2500.3,
+          "ci95_halfwidth": 380.09686626740967
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 614112.1,
+          "ci95_halfwidth": 17214.50481604541
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "full",
+      "count": 10,
+      "mean": 27.29,
+      "ci95_halfwidth": 4.994427722965891,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 27.29,
+          "ci95_halfwidth": 4.994427722965891
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 1749.6,
+          "ci95_halfwidth": 320.2554146084331
+        },
+        "avgDelayMs": {
+          "mean": 447.03599999999994,
+          "ci95_halfwidth": 19.842969371864406
+        },
+        "routeFlaps": {
+          "mean": 1838.4,
+          "ci95_halfwidth": 66.06996520891862
+        },
+        "attackDroppedPackets": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "attackForgedReplies": {
+          "mean": 55624.7,
+          "ci95_halfwidth": 3524.170236561539
+        },
+        "crispAuthFailures": {
+          "mean": 10639.2,
+          "ci95_halfwidth": 545.8284969183616
+        },
+        "application_packets_not_received": {
+          "mean": 4661.4,
+          "ci95_halfwidth": 320.2554146084331
+        },
+        "control_tx": {
+          "mean": 290661.0,
+          "ci95_halfwidth": 16225.277274172595
+        },
+        "aodv_payload_bytes": {
+          "mean": 7466308.2,
+          "ci95_halfwidth": 414284.79219157796
+        },
+        "honest_observer_union_tp": {
+          "mean": 16.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_precision": {
+          "mean": 1.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 5575.0,
+          "ci95_halfwidth": 330.18351717350475
+        },
+        "observations": {
+          "mean": 16214.2,
+          "ci95_halfwidth": 693.6184241067677
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "modified_aodv",
+      "count": 10,
+      "mean": 27.476999999999997,
+      "ci95_halfwidth": 6.941930985263802,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 27.476999999999997,
+          "ci95_halfwidth": 6.941930985263802
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 1761.7,
+          "ci95_halfwidth": 445.05281516819235
+        },
+        "avgDelayMs": {
+          "mean": 378.393,
+          "ci95_halfwidth": 11.152193171620931
+        },
+        "routeFlaps": {
+          "mean": 9695.9,
+          "ci95_halfwidth": 533.0405288238277
+        },
+        "attackDroppedPackets": {
+          "mean": 72.9,
+          "ci95_halfwidth": 19.920260209500405
+        },
+        "attackForgedReplies": {
+          "mean": 50785.9,
+          "ci95_halfwidth": 1816.6230509320776
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 4649.3,
+          "ci95_halfwidth": 445.05281516819235
+        },
+        "control_tx": {
+          "mean": 275868.9,
+          "ci95_halfwidth": 8527.584108586287
+        },
+        "aodv_payload_bytes": {
+          "mean": 7049782.0,
+          "ci95_halfwidth": 222564.563934573
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "ofa_off",
+      "count": 10,
+      "mean": 28.345,
+      "ci95_halfwidth": 5.569825455827996,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 28.345,
+          "ci95_halfwidth": 5.569825455827996
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 1817.2,
+          "ci95_halfwidth": 357.11491187835065
+        },
+        "avgDelayMs": {
+          "mean": 380.104,
+          "ci95_halfwidth": 10.379944124014072
+        },
+        "routeFlaps": {
+          "mean": 10111.8,
+          "ci95_halfwidth": 551.2250655956593
+        },
+        "attackDroppedPackets": {
+          "mean": 114.9,
+          "ci95_halfwidth": 20.16706026843419
+        },
+        "attackForgedReplies": {
+          "mean": 54783.2,
+          "ci95_halfwidth": 4026.4737814068026
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 4593.8,
+          "ci95_halfwidth": 357.11491187835065
+        },
+        "control_tx": {
+          "mean": 294288.2,
+          "ci95_halfwidth": 19900.85316761364
+        },
+        "aodv_payload_bytes": {
+          "mean": 7605383.0,
+          "ci95_halfwidth": 508334.1368673871
+        },
+        "honest_observer_union_tp": {
+          "mean": 1.7,
+          "ci95_halfwidth": 1.6537659948146721
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.10625,
+          "ci95_halfwidth": 0.10336037467591701
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 16545.5,
+          "ci95_halfwidth": 976.6348573311044
+        },
+        "observations": {
+          "mean": 16544.0,
+          "ci95_halfwidth": 976.5323705250404
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "ofa_only",
+      "count": 10,
+      "mean": 30.417999999999996,
+      "ci95_halfwidth": 7.911760996300862,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 30.417999999999996,
+          "ci95_halfwidth": 7.911760996300862
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 1950.1,
+          "ci95_halfwidth": 507.29408318248034
+        },
+        "avgDelayMs": {
+          "mean": 435.10900000000004,
+          "ci95_halfwidth": 16.90529367319138
+        },
+        "routeFlaps": {
+          "mean": 1833.7,
+          "ci95_halfwidth": 100.83293299792334
+        },
+        "attackDroppedPackets": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "attackForgedReplies": {
+          "mean": 53661.7,
+          "ci95_halfwidth": 1393.7002838580947
+        },
+        "crispAuthFailures": {
+          "mean": 9820.2,
+          "ci95_halfwidth": 1070.7592120673921
+        },
+        "application_packets_not_received": {
+          "mean": 4460.9,
+          "ci95_halfwidth": 507.29408318248034
+        },
+        "control_tx": {
+          "mean": 282858.1,
+          "ci95_halfwidth": 6228.2217471572485
+        },
+        "aodv_payload_bytes": {
+          "mean": 7274024.4,
+          "ci95_halfwidth": 151066.8683377687
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "replay_only",
+      "count": 10,
+      "mean": 28.619999999999997,
+      "ci95_halfwidth": 5.449450577631285,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 28.619999999999997,
+          "ci95_halfwidth": 5.449450577631285
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 1834.8,
+          "ci95_halfwidth": 349.3442274441622
+        },
+        "avgDelayMs": {
+          "mean": 384.975,
+          "ci95_halfwidth": 9.56353335015073
+        },
+        "routeFlaps": {
+          "mean": 8670.3,
+          "ci95_halfwidth": 529.372386367054
+        },
+        "attackDroppedPackets": {
+          "mean": 98.8,
+          "ci95_halfwidth": 28.807959367774302
+        },
+        "attackForgedReplies": {
+          "mean": 55288.5,
+          "ci95_halfwidth": 3234.7625673093426
+        },
+        "crispAuthFailures": {
+          "mean": 11.4,
+          "ci95_halfwidth": 5.654890183059501
+        },
+        "application_packets_not_received": {
+          "mean": 4576.2,
+          "ci95_halfwidth": 349.3442274441622
+        },
+        "control_tx": {
+          "mean": 298329.0,
+          "ci95_halfwidth": 16126.659406306997
+        },
+        "aodv_payload_bytes": {
+          "mean": 7704619.6,
+          "ci95_halfwidth": 407072.12510604854
+        },
+        "honest_observer_union_tp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "trust_report_payload_bytes": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "stage1_calls": {
+          "mean": 16832.6,
+          "ci95_halfwidth": 925.3812622038301
+        },
+        "observations": {
+          "mean": 16840.0,
+          "ci95_halfwidth": 929.2367807700867
+        },
+        "replay_tx": {
+          "mean": 55288.5,
+          "ci95_halfwidth": 3234.7625673093426
+        },
+        "replay_accepts": {
+          "mean": 8943.1,
+          "ci95_halfwidth": 659.1292173917758
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 6261.5,
+          "ci95_halfwidth": 355.3258155287331
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "tbmr",
+      "count": 10,
+      "mean": 1.7329999999999999,
+      "ci95_halfwidth": 1.5813003555184313,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 1.7329999999999999,
+          "ci95_halfwidth": 1.5813003555184313
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 111.1,
+          "ci95_halfwidth": 101.35173793853865
+        },
+        "avgDelayMs": {
+          "mean": 477.9799999999999,
+          "ci95_halfwidth": 5.264617512112953
+        },
+        "routeFlaps": {
+          "mean": 11219.9,
+          "ci95_halfwidth": 205.09766129961076
+        },
+        "attackDroppedPackets": {
+          "mean": 58.5,
+          "ci95_halfwidth": 14.144262154369432
+        },
+        "attackForgedReplies": {
+          "mean": 35588.6,
+          "ci95_halfwidth": 568.460605738563
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 6299.9,
+          "ci95_halfwidth": 101.35173793853865
+        },
+        "control_tx": {
+          "mean": 719363.7,
+          "ci95_halfwidth": 24236.906825859165
+        },
+        "aodv_payload_bytes": {
+          "mean": 17429594.0,
+          "ci95_halfwidth": 584159.2346088212
+        },
+        "honest_observer_union_tp": {
+          "mean": 15.3,
+          "ci95_halfwidth": 0.5889337415864865
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.7,
+          "ci95_halfwidth": 0.7578132707183227
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.95625,
+          "ci95_halfwidth": 0.036808358849155405
+        },
+        "honest_observer_union_precision": {
+          "mean": 0.9603134000000001,
+          "ci95_halfwidth": 0.04156730349388205
+        },
+        "trust_report_tx": {
+          "mean": 110.3,
+          "ci95_halfwidth": 27.233821035285757
+        },
+        "trust_report_payload_bytes": {
+          "mean": 1433.9,
+          "ci95_halfwidth": 354.0396734587149
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 509.5,
+          "ci95_halfwidth": 67.17861989130644
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 1086.5,
+          "ci95_halfwidth": 163.2467691466204
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 1049874.5,
+          "ci95_halfwidth": 21792.45389721783
+        }
+      }
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "mode": "tbmr_literal",
+      "count": 10,
+      "mean": 1.7329999999999999,
+      "ci95_halfwidth": 1.5813003555184313,
+      "metrics": {
+        "pdrPercent": {
+          "mean": 1.7329999999999999,
+          "ci95_halfwidth": 1.5813003555184313
+        },
+        "txPackets": {
+          "mean": 6411.0,
+          "ci95_halfwidth": 0.0
+        },
+        "rxPackets": {
+          "mean": 111.1,
+          "ci95_halfwidth": 101.35173793853865
+        },
+        "avgDelayMs": {
+          "mean": 477.9799999999999,
+          "ci95_halfwidth": 5.264617512112953
+        },
+        "routeFlaps": {
+          "mean": 11219.9,
+          "ci95_halfwidth": 205.09766129961076
+        },
+        "attackDroppedPackets": {
+          "mean": 58.5,
+          "ci95_halfwidth": 14.144262154369432
+        },
+        "attackForgedReplies": {
+          "mean": 35588.6,
+          "ci95_halfwidth": 568.460605738563
+        },
+        "crispAuthFailures": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "application_packets_not_received": {
+          "mean": 6299.9,
+          "ci95_halfwidth": 101.35173793853865
+        },
+        "control_tx": {
+          "mean": 719363.7,
+          "ci95_halfwidth": 24236.906825859165
+        },
+        "aodv_payload_bytes": {
+          "mean": 17429594.0,
+          "ci95_halfwidth": 584159.2346088212
+        },
+        "honest_observer_union_tp": {
+          "mean": 15.3,
+          "ci95_halfwidth": 0.5889337415864865
+        },
+        "honest_observer_union_fp": {
+          "mean": 0.7,
+          "ci95_halfwidth": 0.7578132707183227
+        },
+        "honest_observer_union_recall": {
+          "mean": 0.95625,
+          "ci95_halfwidth": 0.036808358849155405
+        },
+        "honest_observer_union_precision": {
+          "mean": 0.9603134000000001,
+          "ci95_halfwidth": 0.04156730349388205
+        },
+        "trust_report_tx": {
+          "mean": 110.3,
+          "ci95_halfwidth": 27.233821035285757
+        },
+        "trust_report_payload_bytes": {
+          "mean": 1433.9,
+          "ci95_halfwidth": 354.0396734587149
+        },
+        "watchdog_forwarded": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "watchdog_timeouts": {
+          "mean": 509.5,
+          "ci95_halfwidth": 67.17861989130644
+        },
+        "stage1_calls": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "observations": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_tx": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_accepts": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_first_hop_rejects": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "replay_cache_waits": {
+          "mean": 0.0,
+          "ci95_halfwidth": 0.0
+        },
+        "tbmr_excluded_control_rx": {
+          "mean": 1086.5,
+          "ci95_halfwidth": 163.2467691466204
+        },
+        "tbmr_trusted_rreq_tx": {
+          "mean": 1049874.5,
+          "ci95_halfwidth": 21792.45389721783
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "nodes": 40,
+      "attack": 20,
+      "contrast": "full-tbmr",
+      "difference_pp": 72.12,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        66.25540536561593,
+        77.98459463438408
+      ],
+      "unadjusted_bootstrap_ci95": [
+        67.22,
+        76.67405000000001
+      ],
+      "p": 4.867010287244293e-10,
+      "holm_p": 6.81381440214201e-09
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "contrast": "full-tbmr_literal",
+      "difference_pp": 72.189,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        66.42229894088443,
+        77.95570105911555
+      ],
+      "unadjusted_bootstrap_ci95": [
+        67.338975,
+        76.62024999999998
+      ],
+      "p": 4.153781092113821e-10,
+      "holm_p": 6.230671638170732e-09
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "contrast": "full-ofa_only",
+      "difference_pp": 0.7160000000000011,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        -3.8049590564285927,
+        5.236959056428595
+      ],
+      "unadjusted_bootstrap_ci95": [
+        -2.997,
+        4.377124999999998
+      ],
+      "p": 0.7284039017791253,
+      "holm_p": 1
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "contrast": "full-ofa_off",
+      "difference_pp": 8.928,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        3.114161420173054,
+        14.741838579826947
+      ],
+      "unadjusted_bootstrap_ci95": [
+        4.245950000000002,
+        13.556075
+      ],
+      "p": 0.007005862682417031,
+      "holm_p": 0.052130458484504476
+    },
+    {
+      "nodes": 40,
+      "attack": 20,
+      "contrast": "full-modified_aodv",
+      "difference_pp": 12.152,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        4.342228930791983,
+        19.961771069208016
+      ],
+      "unadjusted_bootstrap_ci95": [
+        5.870974999999999,
+        18.725199999999997
+      ],
+      "p": 0.0065163073105630595,
+      "holm_p": 0.052130458484504476
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "contrast": "full-tbmr",
+      "difference_pp": 45.379000000000005,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        39.78034057574432,
+        50.97765942425569
+      ],
+      "unadjusted_bootstrap_ci95": [
+        40.7339,
+        49.963025
+      ],
+      "p": 1.951115088231985e-08,
+      "holm_p": 2.5364496147015806e-07
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "contrast": "full-tbmr_literal",
+      "difference_pp": 45.379000000000005,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        39.78034057574432,
+        50.97765942425569
+      ],
+      "unadjusted_bootstrap_ci95": [
+        40.7339,
+        49.963025
+      ],
+      "p": 1.951115088231985e-08,
+      "holm_p": 2.5364496147015806e-07
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "contrast": "full-ofa_only",
+      "difference_pp": 0.16600000000000073,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        -4.605610143462468,
+        4.937610143462469
+      ],
+      "unadjusted_bootstrap_ci95": [
+        -3.5099999999999993,
+        4.175274999999996
+      ],
+      "p": 0.9389945089766707,
+      "holm_p": 1
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "contrast": "full-ofa_off",
+      "difference_pp": 6.165000000000001,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        0.615568628301129,
+        11.714431371698872
+      ],
+      "unadjusted_bootstrap_ci95": [
+        1.602975000000003,
+        10.622050000000003
+      ],
+      "p": 0.033142505839506946,
+      "holm_p": 0.19885503503704166
+    },
+    {
+      "nodes": 60,
+      "attack": 20,
+      "contrast": "full-modified_aodv",
+      "difference_pp": 9.607000000000001,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        3.6954292912291136,
+        15.518570708770888
+      ],
+      "unadjusted_bootstrap_ci95": [
+        4.2893750000000015,
+        14.084999999999999
+      ],
+      "p": 0.005104905987428514,
+      "holm_p": 0.045944153886856624
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "contrast": "full-tbmr",
+      "difference_pp": 25.557,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        20.04523701268476,
+        31.06876298731524
+      ],
+      "unadjusted_bootstrap_ci95": [
+        20.881974999999997,
+        29.886025000000004
+      ],
+      "p": 2.401156796516021e-06,
+      "holm_p": 2.641272476167623e-05
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "contrast": "full-tbmr_literal",
+      "difference_pp": 25.557,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        20.04523701268476,
+        31.06876298731524
+      ],
+      "unadjusted_bootstrap_ci95": [
+        20.881974999999997,
+        29.886025000000004
+      ],
+      "p": 2.401156796516021e-06,
+      "holm_p": 2.641272476167623e-05
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "contrast": "full-ofa_only",
+      "difference_pp": -3.1279999999999997,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        -7.921840002727166,
+        1.6658400027271667
+      ],
+      "unadjusted_bootstrap_ci95": [
+        -7.25015,
+        0.7681749999999953
+      ],
+      "p": 0.17403478696527291,
+      "holm_p": 0.8701739348263646
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "contrast": "full-ofa_off",
+      "difference_pp": -1.055000000000001,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        -4.089275794701011,
+        1.979275794701009
+      ],
+      "unadjusted_bootstrap_ci95": [
+        -3.5120250000000017,
+        1.536099999999998
+      ],
+      "p": 0.4517642010891379,
+      "holm_p": 1
+    },
+    {
+      "nodes": 80,
+      "attack": 20,
+      "contrast": "full-modified_aodv",
+      "difference_pp": -0.18700000000000064,
+      "matched_run_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unadjusted_ci95": [
+        -6.815047612024366,
+        6.441047612024366
+      ],
+      "unadjusted_bootstrap_ci95": [
+        -6.376075,
+        4.2970250000000005
+      ],
+      "p": 0.9505060523240443,
+      "holm_p": 1
+    }
+  ],
+  "contrast_scope": "Paired t contrasts block on the same run index and explicit stream allocation. Intervals and 10,000-resample percentile bootstrap intervals are unadjusted. Holm covers every scheduled full-minus-comparator contrast and is emitted only after all cases pass. Equal mobility trajectories are not asserted.",
+  "method": "TBMR adaptation with declared choices in build/source/README.md"
+}

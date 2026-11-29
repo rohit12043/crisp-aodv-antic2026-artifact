@@ -1,0 +1,2 @@
+tag,crisp,crispAuth,mda,attack,areaMax,numNodes,numGroups,colludersPerGroup,dropRate,stealthAttack,forgeRrep,colludeTagShare,colludeQuorumAlign,rngRun,txPackets,rxPackets,pdrPercent,avgDelayMs,throughputKbps,meanHopDelivered,meanHopFlowMon,deliveredDataCount,attackDroppedPackets,attackForgedReplies,crispAuthFailures,tp,fp,tn,fn,precision,recall,accuracy,fpr,isolationLatencyS,routeFlaps,ctrlTxCount,ctrlTxBytes
+clean_mda,0,1,1,0,750,60,3,4,0.6,0,1,0,0,5,6411,4335,67.6182,78.7541,118.3744,2.4854,1.3517,4335,0,0,0,0,0,60,0,0.0000,0.0000,100.0000,0.0000,-1.0000,3083,41173,1184096

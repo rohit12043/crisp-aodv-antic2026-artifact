@@ -1,0 +1,113 @@
+
+[DBG] Detection Pipeline Counters (all nodes, aggregated)
+  CheckStage1 calls:        7850
+  Check1 HopInvA (hard):    0
+  Check1 HopInvB (anomaly): 0
+  Check1 SeqDecrement:      0
+  Check1 SeqJump (drop):    0
+  Check1 TokenFail (drop):  0
+  Check1 Pass:              7850
+  RecordObservation calls:  15795
+  RecordObs HardViol:       7945
+  RecordObs Anomaly:        0
+
+[DBG] SeqDecrement Baseline Analysis (threshold=500)
+  SeqDec against HIGH baseline (>=threshold, likely forged): 0
+  SeqDec against LOW  baseline (<threshold, likely legit):   0
+  SeqDec caused by other nodes' post-promotion baseline drift: 0
+
+[DBG] Section 12 (Revised) Quorum Baseline Authority Diagnostics
+  Quorum promotions (inline, W>=1.6):             2
+  Decayed quorum promotions (timer, W>=floor):    9
+  Suspicious jumps/bootstrap held pending:        83
+  Jumps within soft threshold (immediate update):  3
+  Pending groups still unresolved:               72
+
+[DBG] Section 14 Downward Baseline Re-Correction Diagnostics
+  Downward baseline corrections applied (W>=1.6): 0
+
+[DBG] First-Seq-Setter Cross-Reference (total unique dsts with first RREP accepted: 0)
+  First setter was a colluder:      0
+  First setter was honest:          0
+  Colluder first + high seq:        0 (poisoned baseline)
+  Honest first + high seq:          0
+
+[DBG] Distribution of hard violation hits among 1 blacklisted honest nodes:
+  Nodes with exactly 6 hard violation hit(s): 1
+
+[DBG] Per-observer Malicious trigger detail for 1 falsely-blacklisted honest nodes:
+  Honest node 10.1.0.6: triggered Malicious at 1 observer(s)
+    observer=12 sumT=13 sumA=9 phiX=0.692
+
+[CRISP] Results
+  crispEnabled:              true
+  mobilityFilterAodvEnabled:true
+  attackEnabled:            true
+  stealthAttack:            false
+  colluderCount:            12
+  txPackets:                6411
+  rxPackets:                4114
+  pdrPercent:               64.17
+  avgDelayMs:               94.98
+  throughputKbps:           112.34
+  attackDroppedPackets:     0
+  attackForgedReplies:      7979
+  crispAuthFailures:        7945
+  crispConfirmations:        214
+  blacklistedColluderCount: 12
+  blacklistedHonestCount:   1
+  truePositive:              12
+  falsePositive:             1
+  trueNegative:              47
+  falseNegative:             0
+  detectionPrecision%:      92.307692
+  detectionRecall%:         100.000000
+  detectionAccuracy%:       98.33
+  falsePositiveRate%:       2.08
+  specificity%:             97.92
+  suspicionLatencyS:        -1 (unavailable)
+  isolationLatencyS:        16.00
+  routeFlaps:               2937
+  mdaDataRouteDecisions:    36031
+  mdaDataViaConfirmedMalicious: 906
+  mdaDataViaConfirmedMalicious%: 2.51
+  mdaRelaySelections:       2545
+  mdaMaliciousRelaySelections: 507
+  mdaMaliciousRelaySelection%: 19.92
+  mdaKinematicRejects:      0
+  mdaRreqSuppressedBySpeed: 11722
+  meanHopDelivered:         2.4052
+  meanHopFlowMon:           1.3068
+  deliveredDataCount:       4114
+  ctrlTxCount:              56018
+  ctrlTxBytes:              1624262
+
+[MDA-DIAG] Per-colluder opportunity audit
+  ip,forgedRreps,blacklisted,hardViolations,mdaRelaySelections,rreqSpeedSuppressions
+  10.1.0.16,214,1,192,13,669
+  10.1.0.17,169,1,163,9,775
+  10.1.0.18,899,1,847,32,0
+  10.1.0.19,482,1,424,53,423
+  10.1.0.23,872,1,787,63,130
+  10.1.0.24,953,1,893,46,0
+  10.1.0.25,1000,1,958,88,0
+  10.1.0.26,440,1,420,49,539
+  10.1.0.30,968,1,940,53,1
+  10.1.0.31,900,1,860,38,5
+  10.1.0.32,191,1,182,14,712
+  10.1.0.33,891,1,857,49,0
+
+--- STDERR ---
+CRISP: Colluder node=15 IP=10.1.0.16
+CRISP: Colluder node=16 IP=10.1.0.17
+CRISP: Colluder node=17 IP=10.1.0.18
+CRISP: Colluder node=18 IP=10.1.0.19
+CRISP: Colluder node=22 IP=10.1.0.23
+CRISP: Colluder node=23 IP=10.1.0.24
+CRISP: Colluder node=24 IP=10.1.0.25
+CRISP: Colluder node=25 IP=10.1.0.26
+CRISP: Colluder node=29 IP=10.1.0.30
+CRISP: Colluder node=30 IP=10.1.0.31
+CRISP: Colluder node=31 IP=10.1.0.32
+CRISP: Colluder node=32 IP=10.1.0.33
+[CRISP] start  crisp=true  mda=true  attack=true  colluders=12  stealthAttack=false

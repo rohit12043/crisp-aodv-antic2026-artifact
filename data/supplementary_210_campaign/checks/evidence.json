@@ -1,0 +1,715 @@
+{
+  "complete": true,
+  "checks": [
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=1"
+      ],
+      "log": "epoch_receive_checks_run_1.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=1"
+      ],
+      "log": "wireless_epoch_recovery_run_1.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=1"
+      ],
+      "log": "sequence_path_checks_run_1.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=1",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_1_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=1",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_1_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=1",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_1_dropping_true.log",
+      "sha256": "0d2764ab35230da40bcb149eb78820edaa214ae968f56c6dfd640100643aa09a",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=1",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_1_dropping_false.log",
+      "sha256": "a6c7d67f323591ffdfc9541fa21cad334cf0d267ec1802f7a259faaa2f1e6ac5",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=2"
+      ],
+      "log": "epoch_receive_checks_run_2.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=2"
+      ],
+      "log": "wireless_epoch_recovery_run_2.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=2"
+      ],
+      "log": "sequence_path_checks_run_2.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=2",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_2_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=2",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_2_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=2",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_2_dropping_true.log",
+      "sha256": "76e93c80e87e87d7e5b129ab30908956895abbe3bf935e878a3c26a1231877ea",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=2",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_2_dropping_false.log",
+      "sha256": "ce26fae28136887f88bb8aa68565b74e672af503702e0ab3bfe7b111f181a55a",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=3"
+      ],
+      "log": "epoch_receive_checks_run_3.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=3"
+      ],
+      "log": "wireless_epoch_recovery_run_3.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=3"
+      ],
+      "log": "sequence_path_checks_run_3.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=3",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_3_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=3",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_3_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=3",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_3_dropping_true.log",
+      "sha256": "841c270cce3652869b483b8e05855190455788ce37f0e17ba30cd8b2cb776fc9",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=3",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_3_dropping_false.log",
+      "sha256": "70a5e80a0893ebfc5fcea6dc660b73396668aa312a2c9546f14214a71426175b",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=4"
+      ],
+      "log": "epoch_receive_checks_run_4.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=4"
+      ],
+      "log": "wireless_epoch_recovery_run_4.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=4"
+      ],
+      "log": "sequence_path_checks_run_4.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=4",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_4_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=4",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_4_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=4",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_4_dropping_true.log",
+      "sha256": "e76caa457e343c97cf0dfbfa6f7b545b724fbcf8daed0e8835a34bab04ebe15e",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=4",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_4_dropping_false.log",
+      "sha256": "1932e53ef593162cc125d38edae0c84f1bbba1adc28451f0e2f558acc1ad9285",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=5"
+      ],
+      "log": "epoch_receive_checks_run_5.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=5"
+      ],
+      "log": "wireless_epoch_recovery_run_5.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=5"
+      ],
+      "log": "sequence_path_checks_run_5.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=5",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_5_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=5",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_5_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=5",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_5_dropping_true.log",
+      "sha256": "623f33e936d090be8e40f1ae14b9f40fe3359268ec798834f19785a995a2f710",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=5",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_5_dropping_false.log",
+      "sha256": "3e6e17b49db040507b2093f759b1944e12824eacf7c6716999f2717159e1dfc3",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=6"
+      ],
+      "log": "epoch_receive_checks_run_6.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=6"
+      ],
+      "log": "wireless_epoch_recovery_run_6.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=6"
+      ],
+      "log": "sequence_path_checks_run_6.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=6",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_6_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=6",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_6_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=6",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_6_dropping_true.log",
+      "sha256": "4c6693291066dd4dd3ca046ecb608625e07ba2b42be4c277920c5164406da2a7",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=6",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_6_dropping_false.log",
+      "sha256": "f3e6622106abe0828336fbf61ca96afedf9fc6d7c06611a8a02f8e2d7d557730",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=7"
+      ],
+      "log": "epoch_receive_checks_run_7.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=7"
+      ],
+      "log": "wireless_epoch_recovery_run_7.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=7"
+      ],
+      "log": "sequence_path_checks_run_7.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=7",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_7_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=7",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_7_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=7",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_7_dropping_true.log",
+      "sha256": "b1d43f7ce6404a91b06e39f3f0a557c181213e6ef5dfdce993255f0b9fdcd087",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=7",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_7_dropping_false.log",
+      "sha256": "92f0b100d4d1d23de2821d59537c881ee1863f4301e776514b021a84091ad510",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=8"
+      ],
+      "log": "epoch_receive_checks_run_8.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=8"
+      ],
+      "log": "wireless_epoch_recovery_run_8.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=8"
+      ],
+      "log": "sequence_path_checks_run_8.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=8",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_8_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=8",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_8_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=8",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_8_dropping_true.log",
+      "sha256": "9eab071e205409a1c640a145e3188708590a78c42038495d6c98bded89c0c0ac",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=8",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_8_dropping_false.log",
+      "sha256": "709d53b29cb3ec3ebf74430c69125571063bac904af423bec2bad034f48e6ea7",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=9"
+      ],
+      "log": "epoch_receive_checks_run_9.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=9"
+      ],
+      "log": "wireless_epoch_recovery_run_9.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=9"
+      ],
+      "log": "sequence_path_checks_run_9.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=9",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_9_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=9",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_9_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=9",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_9_dropping_true.log",
+      "sha256": "94838b4be2f99dbee4884b20613e3c926b67605f5aa47303bb90155182bc1203",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=9",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_9_dropping_false.log",
+      "sha256": "679423a3da4f37532a8f7cded1ca3a8b28e13da67161a3c0d7e8acc12590b737",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/epoch_receive_checks",
+        "--run=10"
+      ],
+      "log": "epoch_receive_checks_run_10.log",
+      "sha256": "dfd26e9fbf62d160d0e2cc3da3cd26d6097842127ba9eb65ecc53eb4990be7a1",
+      "assertions": 39
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/wireless_epoch_recovery",
+        "--run=10"
+      ],
+      "log": "wireless_epoch_recovery_run_10.log",
+      "sha256": "d8147d965a129f489979958439f8e264b65cda5ebe7a4bda576ceb9f08c61677",
+      "assertions": 9
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/sequence_path_checks",
+        "--run=10"
+      ],
+      "log": "sequence_path_checks_run_10.log",
+      "sha256": "0cc0917e864f13e822a10a711d07f7c539473c68c65fb221e28bbca4108fefeb",
+      "assertions": 18
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=10",
+        "--coordinated=true"
+      ],
+      "log": "corroboration_wifi_checks_run_10_coordinated_true.log",
+      "sha256": "ce7c98080f4fa9038f31ac06ff49fc7434db1458e3045c835ad1cf574f69aa2e",
+      "assertions": 45
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/corroboration_wifi_checks",
+        "--run=10",
+        "--coordinated=false"
+      ],
+      "log": "corroboration_wifi_checks_run_10_coordinated_false.log",
+      "sha256": "d5c8f95ed577e1a944f23be4a5402cb039782de5297d76c7f00478c497589dce",
+      "assertions": 44
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=10",
+        "--dropping=true"
+      ],
+      "log": "replay_blackhole_checks_run_10_dropping_true.log",
+      "sha256": "c3496862b79c13acd9d4a3e408e1964c4f82615b8d4832f848cbeeca65ecec01",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/replay_blackhole_checks",
+        "--run=10",
+        "--dropping=false"
+      ],
+      "log": "replay_blackhole_checks_run_10_dropping_false.log",
+      "sha256": "3b5030f0e029ff2afb4e822f423c5d1a107259f821f8bea61642543e392c5c4e",
+      "assertions": 1
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/reputation_checks"
+      ],
+      "log": "reputation_checks.log",
+      "sha256": "6811012e096c10a072413fe4a63ae41120b908874fe624464b41973da7f96ba1",
+      "assertions": 15
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/verifier_benchmark"
+      ],
+      "log": "verifier_benchmark.log",
+      "sha256": "1533e669cd6eb2f210fdca3e65055fbbc2ceb0304e047886357ada12905a291d",
+      "assertions": null
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/vectors_sizes"
+      ],
+      "log": "vectors_sizes.log",
+      "sha256": "09ad6fae8d8eaeee370275f9ad57415257c4a7befac7660115060190c6936270",
+      "assertions": null
+    },
+    {
+      "command": [
+        "data/supplementary_210_campaign/build/bin/firmware_vectors"
+      ],
+      "log": "firmware_vectors.log",
+      "sha256": "c1e24ed4e080e613db08f1be44d28540a1adab1c53de0b3b08df041d7213883b",
+      "assertions": null
+    },
+    {
+      "log": "true_measurements.json",
+      "sha256": "1cc98a8f1cb772fa86d8c368eafb999d4cf259d2bed6ca0952466e5e98370ac0"
+    },
+    {
+      "log": "false_measurements.json",
+      "sha256": "a424de4c82e553060306485cbca4bccec9edd33e22ca11cd1bb4dd8a4ca0d93c"
+    }
+  ]
+}

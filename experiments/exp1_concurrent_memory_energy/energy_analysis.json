@@ -1,0 +1,117 @@
+{
+  "constants": {
+    "bitrate_bps": 1000000.0,
+    "p_tx_w": 1.4,
+    "p_rx_w": 0.97,
+    "p_mcu_w": 0.264,
+    "radio_ref": "Feeney & Nilsson, IEEE INFOCOM 2001 (802.11b 1 Mbps nominal)",
+    "mcu_ref": "Espressif ESP8266EX Datasheet (80 MHz, 3.3 V, 80 mA active CPU)"
+  },
+  "per_op_energy_uJ": {
+    "rrep_10B_tx_uJ": 112.0,
+    "rrep_10B_rx_uJ": 77.6,
+    "hello_32B_tx_uJ": 358.4,
+    "hello_32B_rx_uJ": 248.32,
+    "mcu_1_hash_uJ": 20.27,
+    "mcu_100_hashes_mJ": 2.002,
+    "mcu_10000_hashes_mJ": 200.02
+  },
+  "mission_150s_20pct_attack": [
+    {
+      "nodes": 40,
+      "mode": "full",
+      "mean_control_tx": 74433.8,
+      "mean_payload_bytes": 1941348.2,
+      "est_fleet_ctrl_tx_energy_j": 61.759,
+      "est_per_node_ctrl_tx_energy_mj": 1543.97
+    },
+    {
+      "nodes": 40,
+      "mode": "modified_aodv",
+      "mean_control_tx": 71034.6,
+      "mean_payload_bytes": 1806957.2,
+      "est_fleet_ctrl_tx_energy_j": 58.426,
+      "est_per_node_ctrl_tx_energy_mj": 1460.65
+    },
+    {
+      "nodes": 40,
+      "mode": "ofa_only",
+      "mean_control_tx": 72876.9,
+      "mean_payload_bytes": 1908453.0,
+      "est_fleet_ctrl_tx_energy_j": 60.553,
+      "est_per_node_ctrl_tx_energy_mj": 1513.83
+    },
+    {
+      "nodes": 40,
+      "mode": "tbmr",
+      "mean_control_tx": 240333.5,
+      "mean_payload_bytes": 5887974.1,
+      "est_fleet_ctrl_tx_energy_j": 195.149,
+      "est_per_node_ctrl_tx_energy_mj": 4878.71
+    },
+    {
+      "nodes": 60,
+      "mode": "full",
+      "mean_control_tx": 157387.4,
+      "mean_payload_bytes": 4067999.2,
+      "est_fleet_ctrl_tx_energy_j": 130.173,
+      "est_per_node_ctrl_tx_energy_mj": 2169.55
+    },
+    {
+      "nodes": 60,
+      "mode": "modified_aodv",
+      "mean_control_tx": 148012.0,
+      "mean_payload_bytes": 3783935.4,
+      "est_fleet_ctrl_tx_energy_j": 121.951,
+      "est_per_node_ctrl_tx_energy_mj": 2032.52
+    },
+    {
+      "nodes": 60,
+      "mode": "ofa_only",
+      "mean_control_tx": 159229.4,
+      "mean_payload_bytes": 4121155.2,
+      "est_fleet_ctrl_tx_energy_j": 131.759,
+      "est_per_node_ctrl_tx_energy_mj": 2195.98
+    },
+    {
+      "nodes": 60,
+      "mode": "tbmr",
+      "mean_control_tx": 453626.8,
+      "mean_payload_bytes": 11035004.0,
+      "est_fleet_ctrl_tx_energy_j": 367.462,
+      "est_per_node_ctrl_tx_energy_mj": 6124.36
+    },
+    {
+      "nodes": 80,
+      "mode": "full",
+      "mean_control_tx": 290661.0,
+      "mean_payload_bytes": 7466308.2,
+      "est_fleet_ctrl_tx_energy_j": 239.882,
+      "est_per_node_ctrl_tx_energy_mj": 2998.53
+    },
+    {
+      "nodes": 80,
+      "mode": "modified_aodv",
+      "mean_control_tx": 275868.9,
+      "mean_payload_bytes": 7049782.0,
+      "est_fleet_ctrl_tx_energy_j": 227.265,
+      "est_per_node_ctrl_tx_energy_mj": 2840.81
+    },
+    {
+      "nodes": 80,
+      "mode": "ofa_only",
+      "mean_control_tx": 282858.1,
+      "mean_payload_bytes": 7274024.4,
+      "est_fleet_ctrl_tx_energy_j": 233.534,
+      "est_per_node_ctrl_tx_energy_mj": 2919.17
+    },
+    {
+      "nodes": 80,
+      "mode": "tbmr",
+      "mean_control_tx": 719363.7,
+      "mean_payload_bytes": 17431027.9,
+      "est_fleet_ctrl_tx_energy_j": 581.957,
+      "est_per_node_ctrl_tx_energy_mj": 7274.47
+    }
+  ]
+}

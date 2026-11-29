@@ -1,0 +1,68 @@
+{
+  "source": "User-pasted serial text, received 2026-10-18",
+  "capture_sha256": "553e963ab621dfb14fad32fb8bdee715e9ffe1ad8c2a803a49924d4762fdf219",
+  "captures": 5,
+  "metadata": {
+    "chip_id": "269BC7",
+    "cpu_mhz": "80",
+    "sdk_version": "2.2.2-dev(38a443e)",
+    "core_version": "3.1.2",
+    "free_heap_before_bytes": "51496",
+    "full_chain_storage_required_bytes": "80008",
+    "full_chain_fits_current_free_heap": "NO",
+    "sketch_size_bytes": "276304",
+    "free_heap_after_bytes": "51496",
+    "result_sink": "0"
+  },
+  "measurements": {
+    "seed_hash_32B": {
+      "captures": 5,
+      "repetitions": 5000,
+      "mean_us": "81.152",
+      "observed_min_us": 81,
+      "observed_max_us": 94
+    },
+    "continuity_gap_1": {
+      "captures": 5,
+      "repetitions": 5000,
+      "mean_us": "76.762",
+      "observed_min_us": 76,
+      "observed_max_us": 93
+    },
+    "continuity_gap_10": {
+      "captures": 5,
+      "repetitions": 2500,
+      "mean_us": "759.094",
+      "observed_min_us": 758,
+      "observed_max_us": 775
+    },
+    "continuity_gap_100": {
+      "captures": 5,
+      "repetitions": 500,
+      "mean_us": "7582.536",
+      "observed_min_us": 7577,
+      "observed_max_us": 7597
+    },
+    "anchor_fallback_10000": {
+      "captures": 5,
+      "repetitions": 50,
+      "mean_us": "757652.46",
+      "observed_min_us": 757645,
+      "observed_max_us": 757670
+    },
+    "chain_generation_10000_hashes": {
+      "captures": 5,
+      "repetitions": 50,
+      "mean_us": "757732.54",
+      "observed_min_us": 757725,
+      "observed_max_us": 757746
+    }
+  },
+  "limitations": [
+    "Exact board model and compiler flags not provided.",
+    "Warm-up ordering not identified, so all five supplied captures are retained.",
+    "Same chip across captures, not five independent boards.",
+    "Hash loops only, not the full routing verifier or full chain allocation.",
+    "Garbling outside complete benchmark frames is excluded from parsing."
+  ]
+}

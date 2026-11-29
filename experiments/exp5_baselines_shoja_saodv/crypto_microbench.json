@@ -1,0 +1,10 @@
+{
+  "crisp_sha256_1_us": 0.214,
+  "crisp_sha256_100_us": 22.082,
+  "shoja_sha1_1_us": 0.212,
+  "shoja_sha1_16_us": 3.452,
+  "saodv_ecdsa_p256_sign_us": 17.386,
+  "saodv_ecdsa_p256_verify_us": 55.381,
+  "saodv_rsa_2048_sign_us": 444.467,
+  "saodv_rsa_2048_verify_us": 14.281
+}

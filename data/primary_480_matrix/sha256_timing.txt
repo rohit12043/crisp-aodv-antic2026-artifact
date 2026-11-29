@@ -1,0 +1,9 @@
+CRISP SHA-256 microbenchmark
+single_hash_8B_ns,445.00
+continuity_gap_1_ns,485.87
+continuity_gap_10_ns,4640.00
+anchor_100_steps_ns,50160.38
+anchor_10000_steps_ns,4889333.29
+chain_init_10000_steps_ns,4211785.95
+chain_init_10000_steps_ms,4.21
+checksum,11345133979248957757

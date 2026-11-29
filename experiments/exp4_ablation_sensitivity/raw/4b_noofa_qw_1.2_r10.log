@@ -1,0 +1,119 @@
+
+[DBG] Detection Pipeline Counters (all nodes, aggregated)
+  CheckStage1 calls:        12376
+  Check1 HopInvA (hard):    0
+  Check1 HopInvB (anomaly): 6
+  Check1 SeqDecrement:      1252
+  Check1 SeqJump (drop):    0
+  Check1 TokenFail (drop):  0
+  Check1 Pass:              11124
+  RecordObservation calls:  12376
+  RecordObs HardViol:       1252
+  RecordObs Anomaly:        6
+
+[DBG] SeqDecrement Baseline Analysis (threshold=500)
+  SeqDec against HIGH baseline (>=threshold, likely forged): 1244
+  SeqDec against LOW  baseline (<threshold, likely legit):   8
+  SeqDec caused by other nodes' post-promotion baseline drift: 945
+
+[DBG] Section 12 (Revised) Quorum Baseline Authority Diagnostics
+  Quorum promotions (inline, W>=1.6):             57
+  Decayed quorum promotions (timer, W>=floor):    115
+  Suspicious jumps/bootstrap held pending:        356
+  Jumps within soft threshold (immediate update):  485
+  Pending groups still unresolved:               160
+
+[DBG] Section 14 Downward Baseline Re-Correction Diagnostics
+  Downward baseline corrections applied (W>=1.6): 23
+
+[DBG] First-Seq-Setter Cross-Reference (total unique dsts with first RREP accepted: 0)
+  First setter was a colluder:      0
+  First setter was honest:          0
+  Colluder first + high seq:        0 (poisoned baseline)
+  Honest first + high seq:          0
+
+[DBG] Distribution of hard violation hits among 3 blacklisted honest nodes:
+  Nodes with exactly 27 hard violation hit(s): 1
+  Nodes with exactly 43 hard violation hit(s): 1
+  Nodes with exactly 52 hard violation hit(s): 1
+
+[DBG] Per-observer Malicious trigger detail for 3 falsely-blacklisted honest nodes:
+  Honest node 10.1.0.3: triggered Malicious at 2 observer(s)
+    observer=13 sumT=13 sumA=11 phiX=0.846
+    observer=13 sumT=14 sumA=13 phiX=0.929
+    observer=16 sumT=16 sumA=12 phiX=0.750
+    observer=16 sumT=20 sumA=15 phiX=0.750
+  Honest node 10.1.0.31: triggered Malicious at 1 observer(s)
+    observer=16 sumT=12 sumA=8 phiX=0.667
+    observer=16 sumT=11 sumA=7 phiX=0.636
+  Honest node 10.1.0.38: triggered Malicious at 2 observer(s)
+    observer=12 sumT=10 sumA=10 phiX=1.000
+    observer=12 sumT=15 sumA=12 phiX=0.800
+    observer=16 sumT=12 sumA=8 phiX=0.667
+    observer=16 sumT=12 sumA=8 phiX=0.667
+
+[CRISP] Results
+  crispEnabled:              true
+  mobilityFilterAodvEnabled:false
+  attackEnabled:            true
+  stealthAttack:            false
+  colluderCount:            8
+  txPackets:                6411
+  rxPackets:                5073
+  pdrPercent:               79.13
+  avgDelayMs:               182.68
+  throughputKbps:           138.53
+  attackDroppedPackets:     297
+  attackForgedReplies:      10179
+  crispAuthFailures:        0
+  crispConfirmations:        30
+  blacklistedColluderCount: 8
+  blacklistedHonestCount:   3
+  truePositive:              8
+  falsePositive:             3
+  trueNegative:              29
+  falseNegative:             0
+  detectionPrecision%:      72.727273
+  detectionRecall%:         100.000000
+  detectionAccuracy%:       92.50
+  falsePositiveRate%:       9.38
+  specificity%:             90.62
+  suspicionLatencyS:        -1 (unavailable)
+  isolationLatencyS:        37.00
+  routeFlaps:               6301
+  mdaDataRouteDecisions:    26237
+  mdaDataViaConfirmedMalicious: 477
+  mdaDataViaConfirmedMalicious%: 1.82
+  mdaRelaySelections:       0
+  mdaMaliciousRelaySelections: 0
+  mdaMaliciousRelaySelection%: 0.00
+  mdaKinematicRejects:      0
+  mdaRreqSuppressedBySpeed: 0
+  meanHopDelivered:         1.0505
+  meanHopFlowMon:           1.0763
+  deliveredDataCount:       5073
+  intermZeroTagCount:       2809
+  ctrlTxCount:              65388
+  ctrlTxBytes:              1735130
+
+[MDA-DIAG] Per-colluder opportunity audit
+  ip,forgedRreps,blacklisted,hardViolations,mdaRelaySelections,rreqSpeedSuppressions
+  10.1.0.11,1289,1,16,0,0
+  10.1.0.12,1265,1,71,0,0
+  10.1.0.13,1247,1,48,0,0
+  10.1.0.14,1284,1,82,0,0
+  10.1.0.16,1256,1,63,0,0
+  10.1.0.17,1282,1,73,0,0
+  10.1.0.18,1291,1,102,0,0
+  10.1.0.19,1265,1,66,0,0
+
+--- STDERR ---
+CRISP: Colluder node=10 IP=10.1.0.11
+CRISP: Colluder node=11 IP=10.1.0.12
+CRISP: Colluder node=12 IP=10.1.0.13
+CRISP: Colluder node=13 IP=10.1.0.14
+CRISP: Colluder node=15 IP=10.1.0.16
+CRISP: Colluder node=16 IP=10.1.0.17
+CRISP: Colluder node=17 IP=10.1.0.18
+CRISP: Colluder node=18 IP=10.1.0.19
+[CRISP] start  crisp=true  mda=false  attack=true  colluders=8  stealthAttack=false

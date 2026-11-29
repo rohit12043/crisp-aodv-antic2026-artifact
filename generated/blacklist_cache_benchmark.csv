@@ -1,0 +1,4 @@
+nodes,queries,trials,cachedMedianNs,recomputeMedianNs,speedup,checksumMatch
+40,10000000,15,21.438,21.882,1.021,true
+60,10000000,15,23.802,23.635,0.993,true
+80,10000000,15,26.351,25.450,0.966,true

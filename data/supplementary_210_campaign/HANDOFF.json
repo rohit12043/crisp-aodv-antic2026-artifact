@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "planned_runs": 210,
+  "original_matrix_sha256": "7e9f9f0e9d6c4ffca874cc21ee8d8fb178102d0ac4df5a2b32ff88080c2d6865",
+  "claims_requiring_attention": [],
+  "remaining_limits": [
+    "TBMR is an adaptation. Two declared interpretations cannot establish the authors intended either one.",
+    "The baseline uses modified AODV headers, not a native-AODV build.",
+    "Finite tests do not establish loop freedom, wraparound compatibility or protocol-specific forgery bounds.",
+    "Wireless epoch recovery is tested between direct neighbors. Authenticated multi-hop anchor recovery remains untested.",
+    "Controlled coordinated-witness tests do not cover mobile collusion, Sybil identities or forged recommendations.",
+    "The ESP8266 evidence covers hash loops on one chip. Full-chain storage exceeds its reported free heap.",
+    "Experiments cover three 20-percent-attacker cells, not every original matrix cell.",
+    "Results still require independent inspection and manuscript, response-letter and artifact updates."
+  ]
+}

@@ -1,0 +1,1 @@
+PASS valid_tag_replay_counterexample run=3 dropping=1 delivered=10 sent=30 replayedReplies=20 authFailures=0 relayConfirmed=0

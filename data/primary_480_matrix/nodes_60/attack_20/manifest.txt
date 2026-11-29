@@ -1,0 +1,15 @@
+created=2026-07-31T15:07:32.236650+00:00
+seeds=1,2,3,4,5,6,7,8,9,10
+modes=plain,crisp,mda_aodv,crisp_mda
+attack=true
+numNodes=60
+numGroups=6
+colludersPerGroup=2
+extra_args=--dropRate=1 --simTime=150 --areaMax=300
+mobility_trace_dir=
+mobility_trace_interval=15
+
+plain: Plain AODV; no CRISP detector or OFA authentication.
+crisp: CRISP-AODV current security path; MDA mobility filtering disabled.
+mda_aodv: MDA-AODV-style speed/direction filtering; CRISP security disabled.
+crisp_mda: CRISP security plus MDA-AODV-style mobility filtering.

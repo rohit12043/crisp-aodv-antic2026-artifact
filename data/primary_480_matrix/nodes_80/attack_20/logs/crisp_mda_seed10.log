@@ -1,0 +1,115 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+CRISP: Colluder node=20 IP=10.1.0.21
+CRISP: Colluder node=21 IP=10.1.0.22
+CRISP: Colluder node=22 IP=10.1.0.23
+CRISP: Colluder node=23 IP=10.1.0.24
+CRISP: Colluder node=30 IP=10.1.0.31
+CRISP: Colluder node=31 IP=10.1.0.32
+CRISP: Colluder node=32 IP=10.1.0.33
+CRISP: Colluder node=33 IP=10.1.0.34
+CRISP: Colluder node=40 IP=10.1.0.41
+CRISP: Colluder node=41 IP=10.1.0.42
+CRISP: Colluder node=42 IP=10.1.0.43
+CRISP: Colluder node=43 IP=10.1.0.44
+CRISP: Colluder node=50 IP=10.1.0.51
+CRISP: Colluder node=51 IP=10.1.0.52
+CRISP: Colluder node=52 IP=10.1.0.53
+CRISP: Colluder node=53 IP=10.1.0.54
+[CRISP] start  crisp=true  mda=true  attack=true  colluders=16  stealthAttack=false
+
+[DBG] Detection Pipeline Counters (all nodes, aggregated)
+  CheckStage1 calls:        6128
+  Check1 HopInvA (hard):    0
+  Check1 HopInvB (anomaly): 0
+  Check1 SeqDecrement:      0
+  Check1 SeqJump (drop):    0
+  Check1 TokenFail (drop):  0
+  Check1 Pass:              6128
+  RecordObservation calls:  15770
+  RecordObs HardViol:       9642
+  RecordObs Anomaly:        0
+
+[DBG] SeqDecrement Baseline Analysis (threshold=500)
+  SeqDec against HIGH baseline (>=threshold, likely forged): 0
+  SeqDec against LOW  baseline (<threshold, likely legit):   0
+  SeqDec caused by other nodes' post-promotion baseline drift: 0
+
+[DBG] Section 12 (Revised) Quorum Baseline Authority Diagnostics
+  Quorum promotions (inline, W>=1.6):             4
+  Decayed quorum promotions (timer, W>=floor):    0
+  Suspicious jumps/bootstrap held pending:        43
+  Jumps within soft threshold (immediate update):  2
+  Pending groups still unresolved:               39
+
+[DBG] Section 14 Downward Baseline Re-Correction Diagnostics
+  Downward baseline corrections applied (W>=1.6): 0
+
+[DBG] First-Seq-Setter Cross-Reference (total unique dsts with first RREP accepted: 0)
+  First setter was a colluder:      0
+  First setter was honest:          0
+  Colluder first + high seq:        0 (poisoned baseline)
+  Honest first + high seq:          0
+
+[DBG] Distribution of hard violation hits among 0 blacklisted honest nodes:
+
+[DBG] Per-observer Malicious trigger detail for 0 falsely-blacklisted honest nodes:
+
+[CRISP] Results
+  crispEnabled:              true
+  mobilityFilterAodvEnabled:true
+  attackEnabled:            true
+  stealthAttack:            false
+  colluderCount:            16
+  txPackets:                6411
+  rxPackets:                2417
+  pdrPercent:               37.70
+  avgDelayMs:               425.62
+  throughputKbps:           66.00
+  attackDroppedPackets:     0
+  attackForgedReplies:      50315
+  crispAuthFailures:        9642
+  crispConfirmations:        170
+  blacklistedColluderCount: 16
+  blacklistedHonestCount:   0
+  truePositive:              16
+  falsePositive:             0
+  trueNegative:              64
+  falseNegative:             0
+  detectionPrecision%:      100.000000
+  detectionRecall%:         100.000000
+  detectionAccuracy%:       100.00
+  falsePositiveRate%:       0.00
+  specificity%:             100.00
+  suspicionLatencyS:        -1 (unavailable)
+  isolationLatencyS:        21.00
+  routeFlaps:               2119
+  mdaDataRouteDecisions:    87773
+  mdaDataViaConfirmedMalicious: 4569
+  mdaDataViaConfirmedMalicious%: 5.21
+  mdaRelaySelections:       875
+  mdaMaliciousRelaySelections: 258
+  mdaMaliciousRelaySelection%: 29.49
+  mdaKinematicRejects:      0
+  mdaRreqSuppressedBySpeed: 48467
+
+[MDA-DIAG] Per-colluder opportunity audit
+  ip,forgedRreps,blacklisted,hardViolations,mdaRelaySelections,rreqSpeedSuppressions
+  10.1.0.21,3636,1,764,19,0
+  10.1.0.22,1299,1,295,15,2371
+  10.1.0.23,3156,1,580,9,486
+  10.1.0.24,3559,1,567,16,202
+  10.1.0.31,2703,1,556,29,969
+  10.1.0.32,3626,1,649,10,23
+  10.1.0.33,1373,1,239,7,2273
+  10.1.0.34,3482,1,475,10,216
+  10.1.0.41,3724,1,510,12,6
+  10.1.0.42,3679,1,549,15,0
+  10.1.0.43,2061,1,537,31,1549
+  10.1.0.44,3173,1,616,7,361
+  10.1.0.51,3749,1,663,16,15
+  10.1.0.52,3797,1,967,23,0
+  10.1.0.53,3749,1,997,19,0
+  10.1.0.54,3549,1,672,20,34
